@@ -1,6 +1,6 @@
 [oneAPI_Support_Headers]
-git-tree-sha1 = "5277ca869e51f2892ec0ef618692e6020456a184"
+git-tree-sha1 = "1d081c365cd0a53e2e851261d037171703dd0f96"
 
     [[oneAPI_Support_Headers.download]]
-    sha256 = "2d53e4f72723188528db214c22c746b80b03a07f6af30eeaf0c220aae36b4afc"
-    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Support_Headers_jll.jl/releases/download/oneAPI_Support_Headers-v2026.2.2+0/oneAPI_Support_Headers.v2026.2.2.any.tar.gz"
+    sha256 = "c418c19cdae127f816fcc483afa5096d3bddc4910b3a4b5625687837ea279220"
+    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Support_Headers_jll.jl/releases/download/oneAPI_Support_Headers-v2026.3.0+0/oneAPI_Support_Headers.v2026.3.0.any.tar.gz"
